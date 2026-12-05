@@ -12,7 +12,7 @@
     "uptimeYear": "100.00%",
     "time": 320,
     "timeDay": 249,
-    "timeWeek": 329,
+    "timeWeek": 246,
     "timeMonth": 309,
     "timeYear": 320,
     "dailyMinutesDown": {}
@@ -30,7 +30,7 @@
     "uptimeYear": "100.00%",
     "time": 290,
     "timeDay": 185,
-    "timeWeek": 200,
+    "timeWeek": 181,
     "timeMonth": 237,
     "timeYear": 290,
     "dailyMinutesDown": {}
@@ -48,7 +48,7 @@
     "uptimeYear": "100.00%",
     "time": 1035,
     "timeDay": 1137,
-    "timeWeek": 1455,
+    "timeWeek": 1464,
     "timeMonth": 1169,
     "timeYear": 1035,
     "dailyMinutesDown": {}
@@ -66,7 +66,7 @@
     "uptimeYear": "100.00%",
     "time": 192,
     "timeDay": 164,
-    "timeWeek": 150,
+    "timeWeek": 141,
     "timeMonth": 177,
     "timeYear": 192,
     "dailyMinutesDown": {}
@@ -84,7 +84,7 @@
     "uptimeYear": "100.00%",
     "time": 454,
     "timeDay": 406,
-    "timeWeek": 403,
+    "timeWeek": 392,
     "timeMonth": 462,
     "timeYear": 454,
     "dailyMinutesDown": {}
@@ -102,7 +102,7 @@
     "uptimeYear": "100.00%",
     "time": 376,
     "timeDay": 302,
-    "timeWeek": 283,
+    "timeWeek": 273,
     "timeMonth": 325,
     "timeYear": 376,
     "dailyMinutesDown": {}
@@ -120,7 +120,7 @@
     "uptimeYear": "100.00%",
     "time": 521,
     "timeDay": 479,
-    "timeWeek": 463,
+    "timeWeek": 452,
     "timeMonth": 506,
     "timeYear": 521,
     "dailyMinutesDown": {}
@@ -138,7 +138,7 @@
     "uptimeYear": "100.00%",
     "time": 342,
     "timeDay": 316,
-    "timeWeek": 302,
+    "timeWeek": 292,
     "timeMonth": 332,
     "timeYear": 342,
     "dailyMinutesDown": {}
@@ -149,18 +149,18 @@
     "icon": "https://icons.duckduckgo.com/ip3/api.fitnassist.co.ico",
     "slug": "food-scanning",
     "status": "down",
-    "uptime": "38.81%",
+    "uptime": "38.79%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
-    "uptimeYear": "38.81%",
+    "uptimeYear": "38.79%",
     "time": 300,
     "timeDay": 184,
-    "timeWeek": 160,
+    "timeWeek": 150,
     "timeMonth": 181,
     "timeYear": 300,
     "dailyMinutesDown": {
-      "2026-12-05": 248,
+      "2026-12-05": 293,
       "2026-12-04": 1440,
       "2026-12-03": 1440,
       "2026-12-02": 1440,
@@ -216,7 +216,7 @@
     "uptimeYear": "99.20%",
     "time": 253,
     "timeDay": 189,
-    "timeWeek": 207,
+    "timeWeek": 196,
     "timeMonth": 233,
     "timeYear": 253,
     "dailyMinutesDown": {
