@@ -41,11 +41,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/api.fitnassist.co.ico",
     "slug": "database",
     "status": "down",
-    "uptime": "99.91%",
-    "uptimeDay": "99.98%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "99.72%",
-    "uptimeYear": "99.91%",
+    "uptime": "99.90%",
+    "uptimeDay": "98.90%",
+    "uptimeWeek": "99.84%",
+    "uptimeMonth": "99.69%",
+    "uptimeYear": "99.90%",
     "time": 1111,
     "timeDay": 547,
     "timeWeek": 792,
@@ -53,7 +53,7 @@
     "timeYear": 1111,
     "dailyMinutesDown": {
       "2026-12-24": 121,
-      "2027-01-01": 0
+      "2027-01-01": 16
     }
   },
   {
@@ -163,7 +163,7 @@
     "timeMonth": 186,
     "timeYear": 269,
     "dailyMinutesDown": {
-      "2027-01-01": 241,
+      "2027-01-01": 256,
       "2026-12-31": 1440,
       "2026-12-30": 1440,
       "2026-12-29": 1440,
