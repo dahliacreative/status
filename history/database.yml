@@ -1,7 +1,7 @@
 url: https://api.fitnassist.co/health/database
-status: up
-code: 200
-responseTime: 878
-lastUpdated: 2027-01-01T03:35:15.279Z
+status: down
+code: 503
+responseTime: 216
+lastUpdated: 2027-01-01T04:00:14.434Z
 startTime: 2026-10-01T19:54:28.459Z
 generator: Upptime <https://github.com/upptime/upptime>
